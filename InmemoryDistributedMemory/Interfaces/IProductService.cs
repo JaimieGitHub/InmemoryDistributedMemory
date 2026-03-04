@@ -7,8 +7,5 @@ namespace InmemoryDistributedMemory.Interfaces
         Task<List<Product>> GetProductAsync();
     }
 
-    public interface IEmpService
-    {
-        Task<List<Employee>> GetEmpAsync();
-    }
+   
 }
