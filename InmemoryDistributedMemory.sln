@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InmemoryDistributedMemory", "InmemoryDistributedMemory\InmemoryDistributedMemory.csproj", "{FE00E43B-16C4-46B4-84A5-A8DB8BD75FCC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FE00E43B-16C4-46B4-84A5-A8DB8BD75FCC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE00E43B-16C4-46B4-84A5-A8DB8BD75FCC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE00E43B-16C4-46B4-84A5-A8DB8BD75FCC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE00E43B-16C4-46B4-84A5-A8DB8BD75FCC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F3B8F3FD-C298-43B3-8DA6-D4B70F4A463A}
+	EndGlobalSection
+EndGlobal
